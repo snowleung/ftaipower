@@ -30,20 +30,12 @@ Agent 型（单个 AI 专家）
 
 ## 安装
 
-将专家包目录放到专家目录下：
+在 WorkBuddy 对话中直接告诉 AI：
 
-```
-/Users/hans/.workbuddy/plugins/marketplaces/my-experts/plugins/cosmetic-safety-expert/
-```
+> 帮我安装 cosmetic-safety-expert 专家包，目录在 ftaipower/cosmetic-safety-expert/
 
-然后运行注册命令使其可见：
+AI 会自动完成初始化、校验和注册，无需手动敲命令。
 
-```bash
-python3 scripts/register_expert.py <expert-dir>
-```
+如果是从 GitHub 获取：
 
-## 打包分享
-
-```bash
-zip -r cosmetic-safety-expert.zip cosmetic-safety-expert/
-```
+> 从 https://github.com/snowleung/ftaipower clone 仓库，把里面的 cosmetic-safety-expert 注册为专家
