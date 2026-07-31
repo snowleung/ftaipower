@@ -30,12 +30,8 @@ Agent 型（单个 AI 专家）
 
 ## 安装
 
-在 WorkBuddy 对话中直接告诉 AI：
+把这句话发给你的 WorkBuddy AI，它会自动完成下载、安装和注册：
 
-> 帮我安装 cosmetic-safety-expert 专家包，目录在 ftaipower/cosmetic-safety-expert/
+> 从 https://github.com/snowleung/ftaipower 安装 cosmetic-safety-expert 专家包
 
-AI 会自动完成初始化、校验和注册，无需手动敲命令。
-
-如果是从 GitHub 获取：
-
-> 从 https://github.com/snowleung/ftaipower clone 仓库，把里面的 cosmetic-safety-expert 注册为专家
+30 秒后就能在专家中心找到「化妆品安评助手」。
