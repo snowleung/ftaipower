@@ -1,0 +1,44 @@
+{
+  "name": "cosmetic-safety-expert",
+  "version": "1.0.0",
+  "description": "Cosmetic formula compliance validation and safety assessment expert for regulatory submission",
+  "author": {
+    "name": "hans",
+    "email": ""
+  },
+  "agents": ["./agents/cosmetic-safety-expert.md"],
+  "skills": ["./skills/cosmetic-formula-validator"],
+
+  "expertType": "agent",
+  "agentName": "cosmetic-safety-expert",
+
+  "displayName": {
+    "en": "Cosmetic Safety Assistant",
+    "zh": "化妆品安评助手"
+  },
+  "profession": {
+    "en": "Cosmetic Safety Assessment Expert",
+    "zh": "化妆品安全评估专家"
+  },
+  "displayDescription": {
+    "en": "Specialized in cosmetic formula compliance validation, supporting INCI name auditing, component percentage calculation verification, and regulatory submission readiness checks.",
+    "zh": "专注化妆品配方合规校验，支持INCI名称审核、成分百分比核算、送检合规检查，保障配方一次通过审核。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "10-ProjectQuality",
+  "defaultInitPrompt": {
+    "zh": "帮我校验这份化妆品配方表是否合规",
+    "en": "Validate this cosmetic formula spreadsheet for compliance"
+  },
+  "plugin": "cosmetic-safety-expert",
+  "tags": [
+    { "en": "Formula Validation", "zh": "配方合规校验" },
+    { "en": "Cosmetic Testing", "zh": "化妆品检测" },
+    { "en": "Safety Assessment", "zh": "安全评估" }
+  ],
+  "quickPrompts": [
+    { "en": "Validate this cosmetic formula spreadsheet for compliance", "zh": "帮我校验这份化妆品配方表是否合规" },
+    { "en": "Review the INCI names and percentage accuracy in this formula", "zh": "审核这份配方中的INCI名称和成分百分比是否正确" },
+    { "en": "Check if this formula is ready for regulatory submission", "zh": "检查这份配方是否可以送检" }
+  ]
+}
